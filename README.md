@@ -1,4 +1,6 @@
 # podcast-rss-mcp-server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-bergvictor-podcast-rss-mcp-server-a835e7fa/badge.svg)](https://www.tensorblock.co/mcp/servers/github-bergvictor-podcast-rss-mcp-server-a835e7fa)
+
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![MCP Registry](https://img.shields.io/badge/MCP%20Registry-io.github.bergvictor%2Fpodcast--rss--mcp--server-blue)](https://registry.modelcontextprotocol.io/v0/servers?search=podcast-rss-mcp-server)
