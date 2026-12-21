@@ -104,11 +104,12 @@ python -m venv .venv
 .venv/bin/pytest -v
 ```
 
-## Related
+## Related Tools & Guides
 
 - Live browser checker: [vimplement-tools.pages.dev/podcast-email-finder](https://vimplement-tools.pages.dev/podcast-email-finder/)
+- Guide — Connecting Claude Code & Cursor to live public data APIs via MCP: [vimplement-tools.pages.dev/guides/claude-code-mcp-data-apis](https://vimplement-tools.pages.dev/guides/claude-code-mcp-data-apis/)
 - Hosted Apify API (bulk discovery, scheduling, webhooks, datasets): [apify.com/vimplement/podcast-rss-host-email-episode-scraper](https://apify.com/vimplement/podcast-rss-host-email-episode-scraper)
-- Done-for-you 48h setup ($299): [vimplement-tools.pages.dev/dfy-setup](https://vimplement-tools.pages.dev/dfy-setup/)
+- Done-for-you 48h async pipeline setup ($299 flat): [vimplement-tools.pages.dev/dfy-setup](https://vimplement-tools.pages.dev/dfy-setup/)
 - Full 22-tool hosted MCP toolkit: [github.com/bergvictor/vimplement-mcp-toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit)
 
 ## License
