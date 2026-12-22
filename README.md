@@ -19,6 +19,17 @@ All tools are strictly read-only and query public podcast directories (Apple iTu
 
 `limit` is clamped to `1..50` (invalid `country` defaults to `US`), `max_episodes` to `0..100`, and `sample_limit` to `5..200`. Requests use a 15-second timeout and perform a single polite retry on HTTP `429` honoring `Retry-After` (capped at 3 seconds).
 
+## Local `stdio` vs Hosted Cloud (Apify PPE) vs `$299` Turnkey Setup
+
+Use this free MIT server for interactive podcast search and single-feed RSS inspection in Claude or Cursor. When you need bulk discovery across hundreds of shows, pre-billing `onlyWithEmail` + `onlyActiveDays` filters, unattended cron schedules, stateful `onlyNew` deduplication in n8n, bulk CSV/JSON exports, or Slack/Teams/CRM/n8n webhook alerts:
+
+| Option | Pricing | What You Get |
+| --- | --- | --- |
+| **Local `stdio` MCP (this repo)** | `$0` (MIT, zero keys) | Interactive Apple Podcasts search (`<=50` results), RSS feed parsing, contact extraction & cadence analysis inside Claude Desktop or Cursor |
+| **Hosted Apify PPE Actor** | `$5 / 1,000` podcasts (`$5/mo` free Apify credit, `$0` idle) | [Podcast Host Email, RSS Feed & Episode Scraper](https://apify.com/vimplement/podcast-rss-host-email-episode-scraper) — `onlyWithEmail` + `onlyActiveDays` pre-billing filters (`$0` filtered), sponsor signals, `<podcast:transcript>`, cron schedules & bulk CSV/JSON |
+| **Live Browser Checker, Guide & n8n** | `$0` (no signup / MIT JSON) | [Live Podcast Email & RSS Finder](https://vimplement-tools.pages.dev/podcast-email-finder/) · [Guide: Claude Code & Cursor MCP Data APIs](https://vimplement-tools.pages.dev/guides/claude-code-mcp-data-apis/) · [n8n Workflow #05](https://vimplement-tools.pages.dev/n8n-templates/) |
+| **Done-For-You 48h Async Setup** | `$299` flat (`$0` retainer) | [Wire active podcast host email & sponsor-signal alerts into HubSpot, Clay, Slack, Teams, Sheets, or n8n in 48h](https://vimplement-tools.pages.dev/dfy-setup/?preset=podcast) |
+
 ## Installation
 
 Run directly with `uvx`:
@@ -106,10 +117,7 @@ python -m venv .venv
 
 ## Related Tools & Guides
 
-- Live browser checker: [vimplement-tools.pages.dev/podcast-email-finder](https://vimplement-tools.pages.dev/podcast-email-finder/)
-- Guide — Connecting Claude Code & Cursor to live public data APIs via MCP: [vimplement-tools.pages.dev/guides/claude-code-mcp-data-apis](https://vimplement-tools.pages.dev/guides/claude-code-mcp-data-apis/)
-- Hosted Apify API (bulk discovery, scheduling, webhooks, datasets): [apify.com/vimplement/podcast-rss-host-email-episode-scraper](https://apify.com/vimplement/podcast-rss-host-email-episode-scraper)
-- Done-for-you 48h async pipeline setup ($299 flat): [vimplement-tools.pages.dev/dfy-setup](https://vimplement-tools.pages.dev/dfy-setup/)
+- B2B Lead Enrichment & RAG API suite overview: [vimplement-tools.pages.dev/b2b-lead-enrichment-rag-api](https://vimplement-tools.pages.dev/b2b-lead-enrichment-rag-api/)
 - Full 22-tool hosted MCP toolkit: [github.com/bergvictor/vimplement-mcp-toolkit](https://github.com/bergvictor/vimplement-mcp-toolkit)
 
 ## License
