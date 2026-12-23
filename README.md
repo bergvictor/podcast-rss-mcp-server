@@ -26,9 +26,22 @@ Use this free MIT server for interactive podcast search and single-feed RSS insp
 | Option | Pricing | What You Get |
 | --- | --- | --- |
 | **Local `stdio` MCP (this repo)** | `$0` (MIT, zero keys) | Interactive Apple Podcasts search (`<=50` results), RSS feed parsing, contact extraction & cadence analysis inside Claude Desktop or Cursor |
+| **Zero-Install Remote MCP & x402 Catalog (Base USDC)** | `$0` MCP preview · `$0.005–$0.01/call` Base USDC (`eip155:8453`, zero API key) | Streamable HTTP MCP at [vimplement-tools.pages.dev/api/mcp](https://vimplement-tools.pages.dev/api/mcp) (12 companion live tools across SEC EDGAR, CISA KEV, OFAC, GovCon, ATS Jobs, Markets, Shopify & Brreg) · [x402 Catalog & Docs](https://vimplement-tools.pages.dev/x402/) · [`/.well-known/x402`](https://vimplement-tools.pages.dev/.well-known/x402) |
 | **Hosted Apify PPE Actor** | `$5 / 1,000` podcasts (`$5/mo` free Apify credit, `$0` idle) | [Podcast Host Email, RSS Feed & Episode Scraper](https://apify.com/vimplement/podcast-rss-host-email-episode-scraper) — `onlyWithEmail` + `onlyActiveDays` pre-billing filters (`$0` filtered), sponsor signals, `<podcast:transcript>`, cron schedules & bulk CSV/JSON |
 | **Live Browser Checker, Guide & n8n** | `$0` (no signup / MIT JSON) | [Live Podcast Email & RSS Finder](https://vimplement-tools.pages.dev/podcast-email-finder/) · [Guide: Claude Code & Cursor MCP Data APIs](https://vimplement-tools.pages.dev/guides/claude-code-mcp-data-apis/) · [n8n Workflow #05](https://vimplement-tools.pages.dev/n8n-templates/) |
 | **Done-For-You 48h Async Setup** | `$299` flat (`$0` retainer) | [Wire active podcast host email & sponsor-signal alerts into HubSpot, Clay, Slack, Teams, Sheets, or n8n in 48h](https://vimplement-tools.pages.dev/dfy-setup/?preset=podcast) |
+
+### Zero-Install Remote MCP & x402 Base USDC Pay-Per-Call
+
+Alongside the hosted Podcast RSS Apify Actor above, you can connect directly to the zero-install Streamable HTTP MCP server (12 companion live data tools, zero API key required):
+
+```bash
+claude mcp add --transport http vimplement-live https://vimplement-tools.pages.dev/api/mcp
+```
+
+Cursor / Claude Desktop `mcp.json`: `{"mcpServers": {"vimplement-live": {"url": "https://vimplement-tools.pages.dev/api/mcp"}}}`
+
+Browse the 12 pay-per-call Base Mainnet USDC (`eip155:8453`, `$0.005–$0.01/call`, zero API keys) companion endpoints at [vimplement-tools.pages.dev/x402/](https://vimplement-tools.pages.dev/x402/) and [`/.well-known/x402`](https://vimplement-tools.pages.dev/.well-known/x402).
 
 ## Installation
 
