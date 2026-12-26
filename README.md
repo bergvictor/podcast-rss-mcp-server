@@ -8,6 +8,16 @@ Standalone, MIT-licensed Model Context Protocol (MCP) server for searching publi
 
 All tools are strictly read-only and query public podcast directories (Apple iTunes Search API with automatic fyyd fallback) and caller-supplied public RSS feeds.
 
+## Instant Hosted Cloud Access (Zero Local Setup)
+
+Skip local `uvx`/Python setup — query live public datasets directly over hosted MCP, pay per call in Base USDC with no API key, or run bulk scheduled podcast email & RSS pipelines with Card/PayPal:
+
+| Access Mode | Pricing & Billing | Direct Live Endpoints |
+| --- | --- | --- |
+| **Free Preview Remote MCP** | **`$0`** (zero auth, zero install) | [`vimplement-tools.pages.dev/api/mcp`](https://vimplement-tools.pages.dev/api/mcp) — `15` zero-auth tools + `x402_bulk_data_query` |
+| **Pure Pay-Per-Call x402 MCP / REST** | **`$0.005–$0.01 / call`** (Base USDC, no API key) | [`vimplement-tools.pages.dev/api/x402/mcp`](https://vimplement-tools.pages.dev/api/x402/mcp) · [`vimplement-tools.pages.dev/x402/`](https://vimplement-tools.pages.dev/x402/) — **25 PaidByBots-verified** Base USDC endpoints |
+| **Managed Bulk API on Apify Store** | **`$2 / 1k`** (`$1–$4/1k` suite, Card/PayPal live) | [Podcast Host Email, RSS Feed & Episode Scraper](https://apify.com/vimplement/podcast-rss-host-email-episode-scraper) (Gold `$1.20/1k`, `onlyWithEmail` + `onlyActiveDays` filters, cron schedules & CSV/JSON) |
+
 ## Tools
 
 | Tool | Parameters | Defaults | Purpose |
